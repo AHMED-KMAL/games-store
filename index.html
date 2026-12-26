@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AHMED Games</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <a class="logo" href="index.html">
+      <img src="images/images.png" alt="AHMED Games logo" />
+    </a>
+    <nav class="header-links">
+      <a href="index.html">Home</a>
+      <a href="#">Our shop</a>
+      <a href="contact-us.html">Contact</a>
+      <a href="#">About</a>
+      <button class="btn" type="button">Sign in</button>
+    </nav>
+  </header>
+
+  <!-- Landing page -->
+  <section class="landing-page">
+    <div class="landing-page-left-section">
+      <span class="eyebrow">Welcome to AHMED store</span>
+      <h1>The best gaming store around</h1>
+      <p>New releases, top categories and the games everyone is playing right now, all in one place.</p>
+      <form class="landing-page-search" onsubmit="return false;">
+        <input type="text" placeholder="Type here..." aria-label="Search games" />
+        <button class="btn" type="submit">Search</button>
+      </form>
+    </div>
+    <div class="landing-page-img">
+      <img src="images/banner-image.jpg" alt="Featured game banner" />
+    </div>
+  </section>
+
+  <!-- Trending games -->
+  <section class="section">
+    <div class="trending-container">
+      <span class="eyebrow">Trending</span>
+      <div class="trending-header">
+        <h1>Trending games</h1>
+        <button class="btn" type="button">View all</button>
+      </div>
+      <div class="trending-cards">
+        <article class="card">
+          <img src="images/trending-01.jpg" alt="Warframe" />
+          <div class="card-info">
+            <div class="card-name">
+              <p>Action</p>
+              <h3>Warframe</h3>
+            </div>
+            <a href="#" aria-label="Add to cart"><img src="images/online-shopping.png" alt="" /></a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/trending-02.jpg" alt="Tower of Fantasy" />
+          <div class="card-info">
+            <div class="card-name">
+              <p>Adventure</p>
+              <h3>Tower of Fantasy</h3>
+            </div>
+            <a href="#" aria-label="Add to cart"><img src="images/online-shopping.png" alt="" /></a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/trending-03.jpg" alt="Super People" />
+          <div class="card-info">
+            <div class="card-name">
+              <p>Action</p>
+              <h3>Super People</h3>
+            </div>
+            <a href="#" aria-label="Add to cart"><img src="images/online-shopping.png" alt="" /></a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/trending-04.jpg" alt="Fantasy game art" />
+          <div class="card-info">
+            <div class="card-name">
+              <p>Adventure</p>
+              <h3>Fantasy</h3>
+            </div>
+            <a href="#" aria-label="Add to cart"><img src="images/online-shopping.png" alt="" /></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Most played -->
+  <section class="section">
+    <div class="mostcontainer">
+      <h5>Top games</h5>
+      <div class="most-header">
+        <h1>Most played</h1>
+        <button class="btn" type="button">View all</button>
+      </div>
+      <div class="most-body-container">
+        <div class="most-body">
+          <img src="images/top-game-01.jpg" alt="Warframe" />
+          <h5>Action</h5>
+          <h4>Warframe</h4>
+          <button class="btn" type="button">Explore</button>
+        </div>
+        <div class="most-body">
+          <img src="images/top-game-02.jpg" alt="PUBG Battlegrounds" />
+          <h5>Shooter</h5>
+          <h4>PUBG</h4>
+          <button class="btn" type="button">Explore</button>
+        </div>
+        <div class="most-body">
+          <img src="images/top-game-03.jpg" alt="Apex Legends" />
+          <h5>Shooter</h5>
+          <h4>Apex Legends</h4>
+          <button class="btn" type="button">Explore</button>
+        </div>
+        <div class="most-body">
+          <img src="images/top-game-04.jpg" alt="The Sims 4" />
+          <h5>Simulation</h5>
+          <h4>The Sims 4</h4>
+          <button class="btn" type="button">Explore</button>
+        </div>
+        <div class="most-body">
+          <img src="images/top-game-05.jpg" alt="Lost Ark" />
+          <h5>Adventure</h5>
+          <h4>Lost Ark</h4>
+          <button class="btn" type="button">Explore</button>
+        </div>
+        <div class="most-body">
+          <img src="images/top-game-06.jpg" alt="Destiny 2" />
+          <h5>Shooter</h5>
+          <h4>Destiny 2</h4>
+          <button class="btn" type="button">Explore</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Top categories -->
+  <section class="section">
+    <div class="top-categories-container">
+      <div class="top-categories-header">
+        <h5>Top games</h5>
+        <h1>Top categories</h1>
+      </div>
+      <div class="card-categories-container">
+        <div class="card-categories">
+          <div class="card-x"><h4>Fighting</h4></div>
+          <img src="images/categories-01.jpg" alt="Brawlhalla" />
+        </div>
+        <div class="card-categories">
+          <div class="card-x"><h4>MOBA</h4></div>
+          <img src="images/categories-02.jpg" alt="Dota 2" />
+        </div>
+        <div class="card-categories">
+          <div class="card-x"><h4>RPG</h4></div>
+          <img src="images/categories-03.jpg" alt="Tower of Fantasy" />
+        </div>
+        <div class="card-categories">
+          <div class="card-x"><h4>Shooter</h4></div>
+          <img src="images/categories-04.jpg" alt="Super People" />
+        </div>
+        <div class="card-categories">
+          <div class="card-x"><h4>Action</h4></div>
+          <img src="images/categories-05.jpg" alt="Warframe" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footerContainer">
+    <div class="footer">
+      <p>Copyright &copy; 2026 AHMED Gaming. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
